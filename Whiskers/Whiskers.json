@@ -10,5 +10,6 @@
         "Midi",
         "Performance",
         "Bard"
-    ]
+    ],
+    "IconUrl": "https://raw.githubusercontent.com/Meowchestra/Whiskers/refs/heads/main/data/icon.png"
 }
