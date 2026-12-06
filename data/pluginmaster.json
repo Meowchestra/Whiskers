@@ -3,9 +3,11 @@
         "Author": "GiR-Zippo, Meowchestra, MoogleTroupe",
         "Name": "Whiskers",
         "InternalName": "Whiskers",
-        "AssemblyVersion": "0.0.3.4",
+        "AssemblyVersion": "0.0.3.5",
         "Description": "MeowMusic companion for enhanced functionality.",
         "ApplicableVersion": "any",
+        "DalamudApiLevel": 15,
+        "TestingDalamudApiLevel": 15,
         "Tags": [
             "MeowMusic",
             "Midi",
@@ -15,14 +17,14 @@
         "LoadRequiredState": 0,
         "LoadPriority": 0,
         "LoadSync": "false",
-        "IconUrl": "https://raw.githubusercontent.com/Meowchestra/Whiskers/main/data/icon.png",
         "Punchline": "Companion plugin for enhanced functionality.",
         "IsHide": "false",
         "IsTestingExclusive": "false",
         "AcceptsFeedback": "false",
         "LastUpdate": "1796534728",
-        "DownloadLinkInstall": "https://github.com/Meowchestra/Whiskers/releases/download/0.0.3.4/latest.zip",
-        "DownloadLinkTesting": "https://github.com/Meowchestra/Whiskers/releases/download/0.0.3.4/latest.zip",
-        "DownloadLinkUpdate": "https://github.com/Meowchestra/Whiskers/releases/download/0.0.3.4/latest.zip"
+        "DownloadLinkInstall": "https://github.com/Meowchestra/Whiskers/releases/download/0.0.3.5/latest.zip",
+        "DownloadLinkTesting": "https://github.com/Meowchestra/Whiskers/releases/download/0.0.3.5/latest.zip",
+        "DownloadLinkUpdate": "https://github.com/Meowchestra/Whiskers/releases/download/0.0.3.5/latest.zip",
+        "IconUrl": "https://raw.githubusercontent.com/Meowchestra/Whiskers/refs/heads/main/data/icon.png"
     }
 ]

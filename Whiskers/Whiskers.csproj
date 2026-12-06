@@ -15,7 +15,7 @@
 
     <Description>MeowMusic companion for enhanced functionality.</Description>
     <PackageProjectUrl>https://github.com/Meowchestra/Whiskers</PackageProjectUrl>
-    <Version>0.0.3.4</Version>
+    <Version>0.0.3.5</Version>
 
     <NoWarn>CA1416</NoWarn>
   </PropertyGroup>
@@ -34,9 +34,9 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="H.Formatters.Newtonsoft.Json" Version="15.0.1-dev.81" />
-    <PackageReference Include="H.Pipes.AccessControl" Version="15.0.1-dev.3" />
-    <PackageReference Include="Newtonsoft.Json" Version="13.0.5-beta1" />
+    <PackageReference Include="H.Formatters.Newtonsoft.Json" Version="15.0.1-dev.83" />
+    <PackageReference Include="H.Pipes.AccessControl" Version="15.0.1-dev.83" />
+    <PackageReference Include="Newtonsoft.Json" Version="14.0.1-beta2" />
     <PackageReference Update="DotNet.ReproducibleBuilds" Version="2.0.5" />
   </ItemGroup>
 

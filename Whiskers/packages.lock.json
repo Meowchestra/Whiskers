@@ -16,49 +16,49 @@
       },
       "H.Formatters.Newtonsoft.Json": {
         "type": "Direct",
-        "requested": "[15.0.1-dev.81, )",
-        "resolved": "15.0.1-dev.81",
-        "contentHash": "FMy68o804uFoEKNbCqvWVBUYlAHJGVJiasJEoNxPmlIQEmFNdzxbSNZgCB881p1cvAyH/r1ubjgGW8A01SDmzA==",
+        "requested": "[15.0.1-dev.83, )",
+        "resolved": "15.0.1-dev.83",
+        "contentHash": "7SHw0SZTUv+9eZmxxbZFtUAHt2hqm8QNJWsQSTrM8VaClB6PnxhST7EW5htZS/SlZ6OVq/rfU8fhSHWUM4fsPQ==",
         "dependencies": {
-          "H.Formatters": "15.0.1-dev.81",
+          "H.Formatters": "15.0.1-dev.83",
           "Newtonsoft.Json": "13.0.4"
         }
       },
       "H.Pipes.AccessControl": {
         "type": "Direct",
-        "requested": "[15.0.1-dev.3, )",
-        "resolved": "15.0.1-dev.3",
-        "contentHash": "yCKepyya6KqDStHAawRpe/pg4ftVGcRSZajQkEHUoN1sslwdApaHaKgU+u1mGI2fsbFSyK6n+5b7QVQwsodbkg==",
+        "requested": "[15.0.1-dev.83, )",
+        "resolved": "15.0.1-dev.83",
+        "contentHash": "xY0+NPxmlh/uYHjtPMz5i1tFgq4pL1kyFT12LSghvbMaACwMDg9mEAKxbphbJk7zcFEVCjndmOp4eP6zXXFOkw==",
         "dependencies": {
-          "H.Pipes": "15.0.1-dev.3",
+          "H.Pipes": "15.0.1-dev.83",
           "NamedPipeServerStream.NetFrameworkVersion": "1.1.13"
         }
       },
       "Newtonsoft.Json": {
         "type": "Direct",
-        "requested": "[13.0.5-beta1, )",
-        "resolved": "13.0.5-beta1",
-        "contentHash": "cGxikAY78u8CPfIT7mkICvI2ZNL7oDsC+DzgVWxtU5DmNhF2qDcU3YheDitdO9TKIra6Y5rHRD2T7oEexbAbLA=="
+        "requested": "[14.0.1-beta2, )",
+        "resolved": "14.0.1-beta2",
+        "contentHash": "zl99ylHjMLPtVbVLeBB0C1VP3N4rXeNQaStErKeRwtZLXRUTWEOdW8rUulBKOwmahdIK1NHAYPZlaBKYZSYccw=="
       },
       "H.Formatters": {
         "type": "Transitive",
-        "resolved": "15.0.1-dev.81",
-        "contentHash": "NaZ3CkrcPukz8jaY2ivvt21RLcz1PMhjyz1COZ6EodlIeiD3rQRhR7OTDFLW411UEg42CLLN0e9YZvXFWV9Ppg=="
+        "resolved": "15.0.1-dev.83",
+        "contentHash": "f39ls8oDMCFUNUydAUyoyvvp7kFg/1CesHZafwz5PynRp2SolWMfkHkYy3GlwqA0uVRd8zv6aSuoJPp4stv0qw=="
       },
       "H.Formatters.System.Text.Json": {
         "type": "Transitive",
-        "resolved": "15.0.1-dev.3",
-        "contentHash": "+cPkcaERvi7CL35/z6BytxjtkRt05hpnGbxnB25Fq8WRT7w0opgbsQKZiUq2/mfuBSSxJFo87Kdghu/jGX4EPQ==",
+        "resolved": "15.0.1-dev.83",
+        "contentHash": "RS2LlO7nzS5r8KC93cRM1ODXLVGM5KwCxaxClgkoGz1HItpWjMbuZcWLDCAGoiTm/WNlxZfAPxjSXnoG4++3Kw==",
         "dependencies": {
-          "H.Formatters": "15.0.1-dev.3"
+          "H.Formatters": "15.0.1-dev.83"
         }
       },
       "H.Pipes": {
         "type": "Transitive",
-        "resolved": "15.0.1-dev.3",
-        "contentHash": "T1tKro9/+P0gIRr5K+7i6ijJ56VRaUqe5UmQodhKjSUFWUl1lpH9InB6g9peSEmRos7s/6O17WYaUSA80LvciA==",
+        "resolved": "15.0.1-dev.83",
+        "contentHash": "vO/02ET8Uyg45qWNmP6peHl700knFN9IY/Z30IeYFYzlShZ5j+I0l1NclAdAhWGBIdldqnWRzzm89wQO5pdqrA==",
         "dependencies": {
-          "H.Formatters.System.Text.Json": "15.0.1-dev.3"
+          "H.Formatters.System.Text.Json": "15.0.1-dev.83"
         }
       },
       "NamedPipeServerStream.NetFrameworkVersion": {
